@@ -1,7 +1,7 @@
 {
     "recommendations": [
-        "yzhang.markdown-all-in-one",
+        "myml.vscode-markdown-plantuml-preview",
         "esbenp.prettier-vscode",
-        "dbaeumer.vscode-eslint"
+        "jebbs.plantuml"
     ]
 }
